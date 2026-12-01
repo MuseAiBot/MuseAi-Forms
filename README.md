@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Forms — Signal Field
 
 A dark, animated, dependency-free visual system for the Muse AI Forms concept: a calmer alternative to generic form tools where people can build a form, share one clean link, collect responses, understand the signal, and follow up automatically.
